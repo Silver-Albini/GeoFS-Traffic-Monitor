@@ -52,4 +52,7 @@ All notable changes to GeoFS Traffic Monitor are documented in this file.
 
 ---
 
-Created by **Silver-Albini**.
+<div align="center">
+  <sub>GeoFS Traffic Monitor &bull; Created and maintained by <a href="https://github.com/Silver-Albini">Silver-Albini</a></sub><br>
+  <sub>Not affiliated with GeoFS. Licensed under the MIT License.</sub>
+</div>
